@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  color-scheme: dark;
+}
+body {
+  margin: 0;
+  background: #121c22;
+  color: #e5efee;
+  font:
+    16px/1.5 system-ui,
+    sans-serif;
+}
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: clamp(20px, 5vw, 56px) 20px;
+}
+header {
+  margin-bottom: 20px;
+}
+.kicker,
+.top,
+.kind {
+  font:
+    700 0.72rem/1.5 ui-monospace,
+    monospace;
+  letter-spacing: 0.11em;
+  color: #81dfbc;
+}
+h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.04;
+  letter-spacing: -0.05em;
+  margin: 10px 0;
+}
+header p,
+.hint {
+  color: #b0c1c4;
+}
+.bar,
+.entry,
+footer,
+.top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.bar {
+  justify-content: space-between;
+  margin: 18px 0;
+}
+.gate {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+label {
+  font-weight: 550;
+}
+input:not([type="checkbox"]), textarea {
+  background: #18272e;
+  color: #eff7f5;
+  border: 1px solid #536a70;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font: inherit;
+}
+#model {
+  max-width: 190px;
+  margin-left: 6px;
+}
+input[type="checkbox"] {
+  width: 19px;
+  height: 19px;
+  accent-color: #74d7b4;
+}
+.terminal {
+  border: 1px solid #456068;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #0e161b;
+}
+.top {
+  padding: 10px 15px;
+  justify-content: space-between;
+  border-bottom: 1px solid #344650;
+}
+.top span {
+  color: #b8c9cd;
+  letter-spacing: 0;
+  font-size: 0.73rem;
+}
+#log {
+  height: clamp(240px, 42vh, 480px);
+  padding: 16px;
+  overflow: auto;
+}
+#log p {
+  margin: 0 0 10px;
+}
+.line {
+  padding: 7px 10px;
+  border-left: 3px solid #5f8995;
+  background: #162329;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.line[data-kind="tool"],
+.line[data-kind="result"] {
+  border-color: #e4b574;
+}
+.line[data-kind="error"] {
+  border-color: #f09084;
+}
+.kind {
+  display: block;
+  color: #a6c4ca;
+  font-size: 0.68rem;
+}
+form {
+  margin-top: 16px;
+}
+.entry {
+  margin: 6px 0 10px;
+}
+.entry textarea {
+  resize: vertical;
+  flex: 1;
+  min-width: 180px;
+}
+button {
+  border: 1px solid #51676d;
+  border-radius: 8px;
+  background: #23343c;
+  color: inherit;
+  padding: 9px 13px;
+  font: 600 0.94rem system-ui;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+button:hover:not(:disabled) {
+  filter: brightness(1.15);
+}
+#send {
+  background: #8ee4c5;
+  color: #10352e;
+  border-color: #8ee4c5;
+}
+details {
+  margin-top: 18px;
+  color: #b5c7c9;
+}
+summary {
+  cursor: pointer;
+}
+a {
+  color: #98e9ca;
+}
